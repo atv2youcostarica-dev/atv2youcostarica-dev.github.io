@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "siteName": "ATV2YOU",
+    "home": {
+      "title": "Alquiler de cuadraciclos en Nosara | Entrega a domicilio | ATV2YOU",
+      "description": "Alquiler de cuadraciclos premium en Nosara y Playa Guiones, entregados en tu hotel, villa o casa vacacional y recogidos al final de tu estadía."
+    },
+    "fleet": {
+      "title": "Nuestros cuadraciclos | Alquiler en Nosara | ATV2YOU",
+      "description": "Alquiler del Kymco MXU 270 en Nosara, Costa Rica, con tarifas diarias, semanales y mensuales y entrega incluida."
+    },
+    "howItWorks": {
+      "title": "Cómo funciona | Entrega de cuadraciclos en Nosara | ATV2YOU",
+      "description": "Elige tu cuadraciclo, selecciona tus fechas y lo entregamos en tu alojamiento en Nosara. Coordinamos la recogida al terminar el alquiler."
+    },
+    "explore": {
+      "title": "Explora Nosara en cuadraciclo | ATV2YOU",
+      "description": "Playa Guiones, el pueblo y la costa: ideas para recorrer Nosara a tu ritmo, con tu propio transporte."
+    },
+    "faqs": {
+      "title": "Preguntas frecuentes | Alquiler de cuadraciclos en Nosara | ATV2YOU",
+      "description": "Respuestas sobre reservas, pagos, entrega, seguro, seguridad y cancelaciones para el alquiler de cuadraciclos en Nosara."
+    },
+    "about": {
+      "title": "Sobre ATV2YOU | Nosara, Costa Rica",
+      "description": "ATV2YOU es un servicio de alquiler de cuadraciclos con base en Nosara, creado alrededor de una idea: tu vehículo debe llegar a ti."
+    },
+    "contact": {
+      "title": "Contacto | ATV2YOU Nosara",
+      "description": "Escríbele al equipo de ATV2YOU por WhatsApp o correo para reservas, alquileres de largo plazo y consultas."
+    },
+    "booking": {
+      "title": "Reserva tu cuadraciclo | ATV2YOU Nosara",
+      "description": "Envía tu solicitud de alquiler a ATV2YOU por WhatsApp y coordina disponibilidad, entrega y precio final."
+    },
+    "legal": {
+      "title": "{document} | ATV2YOU",
+      "description": "{document} de ATV2YOU, alquiler de cuadraciclos en Nosara, Costa Rica."
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "fleet": "Nuestros ATVs",
+    "howItWorks": "Cómo funciona",
+    "explore": "Explora Nosara",
+    "faqs": "Preguntas",
+    "contact": "Contacto",
+    "about": "Nosotros",
+    "bookNow": "Reservar",
+    "book": "Reservar",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "mainNavigation": "Navegación principal",
+    "language": "Idioma",
+    "skipToContent": "Ir al contenido"
+  },
+  "language": {
+    "en": "English",
+    "es": "Español",
+    "switchTo": "Cambiar a {language}"
+  },
+  "hero": {
+    "location": "Nosara · Costa Rica",
+    "title": "Tu ATV. Entregado en tu puerta.",
+    "subtitle": "Descubre Nosara a tu manera. Alquiler de cuadraciclos premium entregados directamente en tu villa, hotel o casa vacacional.",
+    "primaryCta": "Reserva tu ATV",
+    "secondaryCta": "Ver la flota",
+    "scroll": "Desliza"
+  },
+  "bookingBand": {
+    "eyebrow": "Una solicitud sencilla",
+    "title": "Cuéntanos cuándo quieres pasear.",
+    "body": "Comparte algunos detalles y envía tu solicitud de alquiler por WhatsApp. Te confirmaremos disponibilidad y precio final.",
+    "cta": "Solicita tu alquiler"
+  },
+  "intro": {
+    "eyebrow": "Alquiler puerta a puerta",
+    "title": "La libertad de explorar. El lujo de la comodidad.",
+    "body1": "ATV2YOU lleva cuadraciclos premium directamente a los huéspedes en Nosara. Sin oficina de alquiler, sin taxi para ir a recoger un vehículo, sin perder la mañana.",
+    "body2": "Entregamos tu ATV en tu hotel, villa o casa vacacional, te explicamos su uso y lo recogemos cuando termina tu estadía. Tu tiempo se queda donde debe estar: en la playa, en la mesa, explorando.",
+    "points": [
+      "Entrega en tu alojamiento",
+      "Entrega y charla de seguridad en sitio",
+      "Recogida coordinada al terminar el alquiler"
+    ]
+  },
+  "fleet": {
+    "eyebrow": "Nuestra flota",
+    "title": "Preparados para los caminos de Nosara.",
+    "subtitle": "Vehículos limpios antes de cada alquiler y entregados listos para usar.",
+    "from": "Desde",
+    "perDay": "/día",
+    "viewDetails": "Ver detalles",
+    "bookNow": "Reservar",
+    "viewAll": "Ver toda la flota",
+    "rates": "Tarifas de alquiler",
+    "duration": "Duración",
+    "price": "Precio",
+    "dailyRange": "{min} a {max} días",
+    "packageDays": "{days} días",
+    "perDayRate": "{price} por día",
+    "keySpecs": "Especificaciones principales",
+    "specsPending": "Las especificaciones completas se publicarán pronto.",
+    "rateUnconfirmed": "Tarifa por confirmar",
+    "included": "Incluido en cada alquiler",
+    "backToFleet": "Volver a la flota",
+    "gallery": "Galería"
+  },
+  "models": {
+    "kymco": {
+      "name": "Kymco MXU 270",
+      "tagline": "Compacto, automático y fácil de manejar.",
+      "description": "Un cuadraciclo liviano y accesible, con transmisión automática, rango alto y bajo y reversa. Cómodo para quienes manejan un ATV por primera vez y práctico para ir y venir entre playa, pueblo y casa.",
+      "specs": [
+        "Motor de 270 cc",
+        "Transmisión automática CVT",
+        "Rango alto y bajo",
+        "Reversa",
+        "Enfriamiento líquido e inyección electrónica",
+        "Suspensión delantera independiente",
+        "Frenos de disco",
+        "Parrillas de carga delantera y trasera",
+        "Diseño compacto y fácil de manejar"
+      ]
+    },
+    "kodiak": {
+      "name": "Yamaha Kodiak 450",
+      "tagline": "Nuestro modelo de mayor cilindrada.",
+      "description": "Para quienes prefieren una máquina más grande durante su estadía. Las especificaciones completas de este modelo se publicarán pronto.",
+      "specs": []
+    }
+  },
+  "how": {
+    "eyebrow": "Cómo funciona",
+    "title": "La aventura, sin complicaciones.",
+    "steps": [
+      {
+        "title": "Elige tu ATV",
+        "body": "Recorre nuestra flota y elige el vehículo ideal para tu estadía."
+      },
+      {
+        "title": "Selecciona tus fechas",
+        "body": "Envíanos tus fechas y confirmaremos la disponibilidad por WhatsApp."
+      },
+      {
+        "title": "Lo entregamos",
+        "body": "Tu ATV llega a tu alojamiento en Nosara, listo para salir."
+      },
+      {
+        "title": "Disfruta y devuelve",
+        "body": "Explora a tu ritmo. Coordinamos la recogida al terminar tu alquiler."
+      }
+    ]
+  },
+  "included": {
+    "eyebrow": "Qué incluye",
+    "title": "Todo listo antes de arrancar.",
+    "items": [
+      "Entrega y recogida en tu alojamiento",
+      "Casco incluido para el conductor",
+      "Vehículo limpio en cada alquiler",
+      "Charla de seguridad en español e inglés",
+      "Un pasajero adicional permitido; el pasajero debe llevar casco alquilado",
+      "Cascos adicionales disponibles",
+      "Soporte por WhatsApp durante todo el alquiler"
+    ],
+    "insuranceNote": "La cobertura, exclusiones, deducibles y requisitos del seguro se rigen por el contrato de alquiler y la póliza de seguro. Te recomendamos revisar ambos antes de manejar.",
+    "insuranceLink": "Ver información del seguro"
+  },
+  "explore": {
+    "eyebrow": "Explora Nosara",
+    "title": "Otra manera de vivir Nosara.",
+    "body": "Nosara premia a quien se toma su tiempo: un surf temprano en Playa Guiones, café en el pueblo, una cena en un lugar que descubriste por tu cuenta. Tener tu propio transporte convierte la estadía en algo que decides día a día.",
+    "themes": [
+      {
+        "title": "Playa Guiones",
+        "body": "Una playa larga y abierta, centro de la vida surfista de Nosara."
+      },
+      {
+        "title": "Vida de pueblo",
+        "body": "Cafés, restaurantes y el ritmo tranquilo del pueblo."
+      },
+      {
+        "title": "Tu propio horario",
+        "body": "Sal temprano, vuelve tarde, cambia de planes sin coordinar transporte."
+      },
+      {
+        "title": "Paisaje tropical",
+        "body": "Colinas verdes y caminos costeros entre la playa y el pueblo."
+      }
+    ],
+    "routesNote": "Ideas de destino, no rutas de manejo. Los cuadraciclos deben circular por vías públicas; en Costa Rica no se permite manejar en playas ni en áreas protegidas. En la charla de seguridad te explicamos por dónde puedes circular.",
+    "cta": "Descubre Nosara"
+  },
+  "why": {
+    "eyebrow": "Por qué ATV2YOU",
+    "title": "Nosara, a tu manera.",
+    "intro": "Tu tiempo en Nosara es para explorar, no para coordinar transporte. Elige tu ATV y nosotros te lo llevamos.",
+    "items": [
+      {
+        "title": "Puerta a puerta",
+        "body": "Tu ATV llega a donde te hospedas y se va de la misma forma. Sin visitas a oficinas, sin traslados."
+      },
+      {
+        "title": "Bien presentados",
+        "body": "Cada vehículo se limpia y revisa antes de llegar a ti."
+      },
+      {
+        "title": "Precios claros",
+        "body": "Tarifas diarias, semanales y mensuales, publicadas desde el inicio."
+      },
+      {
+        "title": "Atención personal",
+        "body": "Un equipo local por WhatsApp, en inglés y español, durante todo tu alquiler."
+      },
+      {
+        "title": "Reserva sencilla",
+        "body": "Elige tu modelo y tus fechas, y nosotros nos encargamos del resto."
+      },
+      {
+        "title": "Con base en Nosara",
+        "body": "Vivimos aquí. Conocemos los caminos, las temporadas y la zona."
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "De quienes ya recorrieron con nosotros."
+  },
+  "finalCta": {
+    "title": "Tu aventura en Nosara empieza aquí.",
+    "body": "Elige tu ATV, selecciona tus fechas y nosotros nos encargamos del resto.",
+    "cta": "Reserva tu ATV"
+  },
+  "footer": {
+    "tagline": "Alquiler de cuadraciclos premium, entregados en tu puerta en Nosara, Costa Rica.",
+    "explore": "Explorar",
+    "company": "Empresa",
+    "legal": "Legal",
+    "contact": "Contacto",
+    "serviceArea": "Zona de servicio: Nosara y Playa Guiones",
+    "rights": "© {year} ATV2YOU. Todos los derechos reservados."
+  },
+  "legalDocs": {
+    "privacy": "Política de privacidad",
+    "terms": "Términos y condiciones",
+    "rental-agreement": "Contrato de alquiler",
+    "insurance": "Información del seguro",
+    "cancellation": "Política de cancelación",
+    "pending": "Este documento está en preparación. Mientras tanto, escríbenos por WhatsApp si tienes consultas.",
+    "draftNotice": "Versión preliminar publicada mientras finalizamos la información legal definitiva.",
+    "privacyDraft": [
+      "ATV2YOU recopila únicamente la información que una persona proporciona voluntariamente al solicitar disponibilidad o comunicarse por WhatsApp o correo electrónico, como nombre, fechas, ubicación de entrega y comentarios.",
+      "Esta información se utiliza para responder consultas, coordinar entregas y prestar el servicio solicitado. No se vende ni se comparte para fines publicitarios.",
+      "El sitio puede utilizar herramientas de analítica que solo se activan después del consentimiento correspondiente. Puedes solicitar revisión, corrección o eliminación de tus datos escribiendo a atv2youcostarica@gmail.com.",
+      "Los datos pueden conservarse únicamente durante el tiempo necesario para atender la solicitud, cumplir obligaciones legales o resolver incidencias relacionadas con el servicio."
+    ],
+    "termsDraft": [
+      "Las solicitudes enviadas por WhatsApp no constituyen una reserva confirmada. ATV2YOU debe confirmar disponibilidad, fechas, precio final y condiciones antes de la entrega.",
+      "Las tarifas publicadas corresponden al modelo disponible actualmente y pueden estar sujetas a confirmación según la duración y ubicación de entrega.",
+      "Cada ATV puede transportar al conductor y un pasajero adicional. Todo ocupante debe usar casco. ATV2YOU ofrece cascos adicionales sujetos a disponibilidad.",
+      "Los pasajeros deben cumplir las reglas de tránsito aplicables. ATV2YOU no se responsabiliza por multas derivadas del uso de cascos, conducción o incumplimiento de la ley por parte del arrendatario.",
+      "El servicio dentro de Nosara y Playa Guiones incluye coordinación de entrega y recogida. Las entregas fuera de esa zona pueden tener un costo adicional confirmado antes de reservar.",
+      "El alquiler puede terminarse o modificarse si existen requisitos legales, problemas mecánicos, riesgo de seguridad o incumplimientos comunicados por ATV2YOU."
+    ]
+  },
+  "pages": {
+    "fleet": {
+      "eyebrow": "Nuestros ATVs",
+      "title": "La flota.",
+      "intro": "Cada modelo se entrega en tu alojamiento con casco, charla de seguridad y soporte por WhatsApp durante todo el alquiler."
+    },
+    "howItWorks": {
+      "eyebrow": "Cómo funciona",
+      "title": "De tu puerta al descubrimiento.",
+      "intro": "Solicita tu alquiler, recibe tu ATV donde te hospedas y sal a recorrer. Al terminar el alquiler, lo recogemos."
+    },
+    "explore": {
+      "eyebrow": "Explora Nosara",
+      "title": "Más libertad. Menos planificación.",
+      "intro": "Ideas para disfrutar tus días en Nosara con tu propio transporte. Pronto publicaremos una guía local más completa."
+    },
+    "faqs": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Respuestas claras.",
+      "intro": "Consulta la información disponible. Para otros detalles de tu alquiler, escríbenos por WhatsApp.",
+      "confirmedFacts": [
+        {
+          "question": "¿Cuántas personas pueden viajar?",
+          "answer": "Un ATV puede llevar al conductor y un pasajero adicional."
+        },
+        {
+          "question": "¿Necesita casco el pasajero?",
+          "answer": "Sí. El pasajero debe usar casco. Puedes alquilar cascos adicionales."
+        },
+        {
+          "question": "¿En qué idiomas reciben la charla de seguridad?",
+          "answer": "La charla de seguridad se ofrece en español e inglés."
+        },
+        {
+          "question": "¿Pueden entregar fuera de Nosara?",
+          "answer": "Sí, fuera de Nosara existe un costo adicional. Consulta disponibilidad y precio por WhatsApp."
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "Nosotros",
+      "title": "Pensado alrededor de tu estadía.",
+      "intro": "ATV2YOU es un servicio de alquiler con base en Nosara y una idea simple: tu vehículo debe llegar a ti. Entregamos, explicamos, seguimos disponibles y recogemos cuando terminas.",
+      "philosophyTitle": "Cómo trabajamos",
+      "philosophy": [
+        "Tu tiempo en Nosara es limitado. Creemos que nada de él debería irse en coordinar transporte.",
+        "Los vehículos llegan limpios, revisados y listos. Recibes una entrega completa, no solo unas llaves y una firma.",
+        "Respondemos por WhatsApp, en inglés y español, mientras estés manejando."
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contacto",
+      "title": "Hablemos.",
+      "intro": "Para reservas, alquileres de largo plazo o cualquier consulta sobre tu estadía, WhatsApp es la forma más rápida de contactarnos.",
+      "whatsapp": "WhatsApp",
+      "email": "Correo",
+      "instagram": "Instagram",
+      "serviceArea": "Zona de servicio",
+      "serviceAreaBody": "Nosara y Playa Guiones. Para entregas fuera de esta zona, consúltanos primero.",
+      "whatsappMessage": "Hola ATV2YOU, tengo una consulta sobre el alquiler de un cuadraciclo en Nosara."
+    },
+    "notFound": {
+      "title": "Página no encontrada.",
+      "body": "La página que buscas no existe o cambió de dirección.",
+      "cta": "Volver al inicio"
+    },
+    "error": {
+      "title": "Algo salió mal.",
+      "body": "Intenta de nuevo. Si el problema continúa, escríbenos por WhatsApp.",
+      "retry": "Intentar de nuevo"
+    }
+  },
+  "booking": {
+    "eyebrow": "Solicitud de alquiler",
+    "title": "Planea tu paseo por Nosara.",
+    "intro": "Cuéntanos qué necesitas y envía tu solicitud directamente a ATV2YOU por WhatsApp. El alquiler no estará confirmado hasta que nuestro equipo responda con la disponibilidad y el precio final.",
+    "modelLabel": "Modelo de ATV",
+    "quantityLabel": "Cantidad de ATVs",
+    "pickupLabel": "Fecha de recogida",
+    "returnLabel": "Fecha de devolución",
+    "locationLabel": "Lugar de entrega o recogida",
+    "locationPlaceholder": "Hotel, villa o dirección",
+    "nameLabel": "Nombre completo",
+    "namePlaceholder": "Tu nombre completo",
+    "commentsLabel": "Comentarios adicionales",
+    "commentsPlaceholder": "¿Algo más que debamos saber?",
+    "optional": "Opcional",
+    "requestNote": "Esta es una solicitud de alquiler, no una reserva confirmada. Nuestro equipo confirmará la disponibilidad, el precio final y las instrucciones de pago por WhatsApp.",
+    "submit": "Reservar por WhatsApp",
+    "atvSingular": "ATV",
+    "atvPlural": "ATVs",
+    "whatsappGreeting": "¡Hola ATV2YOU!",
+    "whatsappIntro": "Quisiera solicitar el alquiler de un ATV.",
+    "whatsappAvailability": "¿Podrían confirmar la disponibilidad y el precio final del alquiler?",
+    "whatsappThanks": "¡Muchas gracias!",
+    "errors": {
+      "model": "Elige un modelo de ATV.",
+      "quantity": "Ingresa un número entero de al menos un ATV.",
+      "pickup": "Elige una fecha de recogida.",
+      "pickupPast": "La fecha de recogida debe ser hoy o posterior.",
+      "return": "Elige una fecha de devolución.",
+      "returnAfterPickup": "La fecha de devolución debe ser posterior a la fecha de recogida.",
+      "location": "Ingresa un lugar de entrega o recogida.",
+      "name": "Ingresa tu nombre completo."
+    }
+  },
+  "consent": {
+    "body": "Usamos cookies de analítica para entender cómo se usa el sitio. Solo se activan si las aceptas.",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "privacy": "Política de privacidad"
+  },
+  "common": {
+    "whatsappUs": "Escríbenos por WhatsApp",
+    "comingSoon": "Muy pronto"
+  },
+  "media": {
+    "hero": "Cuadraciclo estacionado en un camino costero tropical en Nosara",
+    "intro": "Cuadraciclo entregado en la entrada de una villa en Nosara",
+    "introDetail": "Detalle de la parrilla delantera y el foco de un cuadraciclo",
+    "kymco": "Cuadraciclo Kymco MXU 270",
+    "kodiak": "Cuadraciclo Yamaha Kodiak 450",
+    "exploreBeach": "Surfistas caminando en Playa Guiones al atardecer",
+    "exploreVillage": "Terraza de un café en Nosara",
+    "exploreRoad": "Camino arbolado cerca de Nosara",
+    "finalCta": "Cuadraciclo en un camino sobre la costa de Nosara al atardecer",
+    "placeholder": "Espacio para fotografía"
+  }
+}

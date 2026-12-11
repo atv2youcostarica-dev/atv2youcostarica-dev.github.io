@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "siteName": "ATV2YOU",
+    "home": {
+      "title": "ATV Rental Nosara | Delivered to Your Door | ATV2YOU",
+      "description": "Premium ATV rentals in Nosara and Playa Guiones, delivered to your hotel, villa or vacation rental and collected when your stay ends."
+    },
+    "fleet": {
+      "title": "Our ATVs | ATV Rentals in Nosara | ATV2YOU",
+      "description": "Kymco MXU 270 rentals in Nosara, Costa Rica, with daily, weekly and monthly rates and delivery included."
+    },
+    "howItWorks": {
+      "title": "How It Works | ATV Delivery in Nosara | ATV2YOU",
+      "description": "Choose your ATV, select your dates and we deliver it to your accommodation in Nosara. Pickup is arranged when your rental ends."
+    },
+    "explore": {
+      "title": "Explore Nosara by ATV | ATV2YOU",
+      "description": "Playa Guiones, the village and the coast: ideas for exploring Nosara at your own pace, with your own transport."
+    },
+    "faqs": {
+      "title": "FAQs | ATV Rental Nosara | ATV2YOU",
+      "description": "Answers about booking, payment, delivery, insurance, safety and cancellations for ATV rentals in Nosara."
+    },
+    "about": {
+      "title": "About ATV2YOU | Nosara, Costa Rica",
+      "description": "ATV2YOU is a Nosara-based ATV rental service built around one idea: your vehicle should come to you."
+    },
+    "contact": {
+      "title": "Contact | ATV2YOU Nosara",
+      "description": "Reach the ATV2YOU team on WhatsApp or email for bookings, long-term rentals and questions."
+    },
+    "booking": {
+      "title": "Book Your ATV | ATV2YOU Nosara",
+      "description": "Send ATV2YOU your rental request on WhatsApp and coordinate availability, delivery and final pricing."
+    },
+    "legal": {
+      "title": "{document} | ATV2YOU",
+      "description": "{document} for ATV2YOU ATV rentals in Nosara, Costa Rica."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "fleet": "Our ATVs",
+    "howItWorks": "How It Works",
+    "explore": "Explore Nosara",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "about": "About Us",
+    "bookNow": "Book Now",
+    "book": "Book",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNavigation": "Main navigation",
+    "language": "Language",
+    "skipToContent": "Skip to content"
+  },
+  "language": {
+    "en": "English",
+    "es": "Español",
+    "switchTo": "Switch to {language}"
+  },
+  "hero": {
+    "location": "Nosara · Costa Rica",
+    "title": "Your ATV. Delivered to Your Door.",
+    "subtitle": "Discover Nosara on your own terms. Premium ATV rentals delivered directly to your villa, hotel, or vacation rental.",
+    "primaryCta": "Book Your ATV",
+    "secondaryCta": "Explore Our Fleet",
+    "scroll": "Scroll"
+  },
+  "bookingBand": {
+    "eyebrow": "A simple request",
+    "title": "Tell us when you would like to ride.",
+    "body": "Share a few details and send your rental request to our team on WhatsApp. We will confirm availability and final pricing with you.",
+    "cta": "Request your rental"
+  },
+  "intro": {
+    "eyebrow": "Door-to-door rentals",
+    "title": "The Freedom to Explore. The Luxury of Convenience.",
+    "body1": "ATV2YOU brings premium ATV rentals directly to guests in Nosara. No rental office, no taxi across town to collect a vehicle, no lost morning.",
+    "body2": "We deliver your ATV to your hotel, villa or vacation rental, walk you through it, and collect it when your stay is over. Your time stays where it belongs: on the beach, at the table, out exploring.",
+    "points": [
+      "Delivered to your accommodation",
+      "Handover and safety briefing on site",
+      "Pickup arranged when your rental ends"
+    ]
+  },
+  "fleet": {
+    "eyebrow": "Our Fleet",
+    "title": "Prepared for Nosara's roads.",
+    "subtitle": "Vehicles cleaned before every rental and delivered ready to ride.",
+    "from": "From",
+    "perDay": "/day",
+    "viewDetails": "View Details",
+    "bookNow": "Book Now",
+    "viewAll": "View the full fleet",
+    "rates": "Rental rates",
+    "duration": "Duration",
+    "price": "Price",
+    "dailyRange": "{min} to {max} days",
+    "packageDays": "{days} days",
+    "perDayRate": "{price} per day",
+    "keySpecs": "Key specifications",
+    "specsPending": "Full specifications will be published shortly.",
+    "rateUnconfirmed": "Rate pending confirmation",
+    "included": "Included with every rental",
+    "backToFleet": "Back to our fleet",
+    "gallery": "Gallery"
+  },
+  "models": {
+    "kymco": {
+      "name": "Kymco MXU 270",
+      "tagline": "Compact, automatic and easy to handle.",
+      "description": "A light, approachable ATV with automatic transmission, high and low range and reverse. Comfortable for riders new to ATVs and practical for daily trips between beach, village and home.",
+      "specs": [
+        "270cc engine",
+        "Automatic CVT transmission",
+        "High and low range",
+        "Reverse gear",
+        "Liquid cooling and fuel injection",
+        "Independent front suspension",
+        "Disc brakes",
+        "Front and rear cargo racks",
+        "Compact, easy-to-handle design"
+      ]
+    },
+    "kodiak": {
+      "name": "Yamaha Kodiak 450",
+      "tagline": "Our larger-displacement model.",
+      "description": "For riders who want a larger machine during their stay. Full specifications for this model will be published shortly.",
+      "specs": []
+    }
+  },
+  "how": {
+    "eyebrow": "How It Works",
+    "title": "Adventure, Made Effortless.",
+    "steps": [
+      {
+        "title": "Choose Your ATV",
+        "body": "Explore our fleet and select the vehicle that suits your stay."
+      },
+      {
+        "title": "Select Your Dates",
+        "body": "Send us your dates and we'll confirm availability with you on WhatsApp."
+      },
+      {
+        "title": "We Deliver",
+        "body": "Your ATV arrives at your eligible accommodation in Nosara, ready for your adventure."
+      },
+      {
+        "title": "Enjoy & Return",
+        "body": "Explore at your own pace. We arrange pickup when your rental ends."
+      }
+    ]
+  },
+  "included": {
+    "eyebrow": "What's Included",
+    "title": "Everything arranged before you ride.",
+    "items": [
+      "Delivery and pickup at your accommodation",
+      "Helmet included for the rider",
+      "A clean vehicle on every rental",
+      "Safety briefing in English and Spanish",
+      "One additional passenger is allowed; the passenger must wear a rented helmet",
+      "Additional helmets available",
+      "WhatsApp support throughout your rental"
+    ],
+    "insuranceNote": "Insurance coverage, exclusions, deductibles and eligibility are set out in the rental agreement and the insurance policy. Please review both before you ride.",
+    "insuranceLink": "Read insurance information"
+  },
+  "explore": {
+    "eyebrow": "Explore Nosara",
+    "title": "A Different Way to Experience Nosara.",
+    "body": "Nosara rewards people who take their time: an early surf at Playa Guiones, coffee in the village, dinner somewhere you found on your own. Having your own transport turns a stay into something you shape day by day.",
+    "themes": [
+      {
+        "title": "Playa Guiones",
+        "body": "A long, open beach and the center of Nosara's surf life."
+      },
+      {
+        "title": "Village life",
+        "body": "Cafés, restaurants and the slower rhythm of town."
+      },
+      {
+        "title": "Your own schedule",
+        "body": "Go early, stay late, change plans without arranging a ride."
+      },
+      {
+        "title": "Tropical scenery",
+        "body": "Green hills and coastal roads between beach and village."
+      }
+    ],
+    "routesNote": "Destination ideas, not driving routes. ATVs must stay on public roads; driving on beaches and in protected areas is not permitted in Costa Rica. We cover where you can ride during your safety briefing.",
+    "cta": "Discover Nosara"
+  },
+  "why": {
+    "eyebrow": "Why ATV2YOU",
+    "title": "Nosara, On Your Terms.",
+    "intro": "Your time in Nosara should be spent exploring, not arranging transportation. Choose your ATV, and we'll bring it to you.",
+    "items": [
+      {
+        "title": "Door to door",
+        "body": "Your ATV arrives where you're staying and leaves the same way. No office visits, no transfers."
+      },
+      {
+        "title": "Well presented",
+        "body": "Every vehicle is cleaned and checked before it reaches you."
+      },
+      {
+        "title": "Clear pricing",
+        "body": "Daily, weekly and monthly rates, published up front."
+      },
+      {
+        "title": "Personal support",
+        "body": "A local team on WhatsApp, in English and Spanish, for the length of your rental."
+      },
+      {
+        "title": "Simple booking",
+        "body": "Choose your model and dates, and we take it from there."
+      },
+      {
+        "title": "Based in Nosara",
+        "body": "We live here. We know the roads, the seasons and the area."
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Guest Reviews",
+    "title": "From those who rode with us."
+  },
+  "finalCta": {
+    "title": "Your Nosara Adventure Starts Here.",
+    "body": "Choose your ATV, select your dates, and let us take care of the rest.",
+    "cta": "Book Your ATV"
+  },
+  "footer": {
+    "tagline": "Premium ATV rentals, delivered to your door in Nosara, Costa Rica.",
+    "explore": "Explore",
+    "company": "Company",
+    "legal": "Legal",
+    "contact": "Contact",
+    "serviceArea": "Service area: Nosara and Playa Guiones",
+    "rights": "© {year} ATV2YOU. All rights reserved."
+  },
+  "legalDocs": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rental-agreement": "Rental Agreement",
+    "insurance": "Insurance Information",
+    "cancellation": "Cancellation Policy",
+    "pending": "This document is being finalized. For questions in the meantime, contact us on WhatsApp.",
+    "draftNotice": "Preliminary version published while we finalize the official legal information.",
+    "privacyDraft": [
+      "ATV2YOU collects only information that a person voluntarily provides when requesting availability or contacting us on WhatsApp or email, such as name, dates, delivery location and comments.",
+      "This information is used to answer inquiries, coordinate deliveries and provide the requested service. It is not sold or shared for advertising purposes.",
+      "The website may use analytics tools that only become active after appropriate consent. You may request review, correction or deletion of your information by emailing atv2youcostarica@gmail.com.",
+      "Information may be retained only as long as necessary to handle the request, meet legal obligations or resolve issues related to the service."
+    ],
+    "termsDraft": [
+      "Requests sent through WhatsApp do not constitute a confirmed reservation. ATV2YOU must confirm availability, dates, final price and conditions before delivery.",
+      "Rates currently published apply to the model available now and may remain subject to confirmation based on rental duration and delivery location.",
+      "Each ATV may carry the rider and one additional passenger. Every occupant must wear a helmet. ATV2YOU offers additional helmets subject to availability.",
+      "Passengers must comply with applicable traffic rules. ATV2YOU is not responsible for fines arising from helmet use, riding conduct or legal violations by the renter.",
+      "Delivery and pickup coordination in Nosara and Playa Guiones is included in the service area. Deliveries outside that area may have an additional cost confirmed before booking.",
+      "A rental may be terminated or modified for legal requirements, mechanical issues, safety risks or violations communicated by ATV2YOU."
+    ]
+  },
+  "pages": {
+    "fleet": {
+      "eyebrow": "Our ATVs",
+      "title": "The fleet.",
+      "intro": "Every model is delivered to your accommodation with a helmet, a safety briefing and WhatsApp support for the length of your rental."
+    },
+    "howItWorks": {
+      "eyebrow": "How It Works",
+      "title": "From your doorstep to discovery.",
+      "intro": "Request your rental, receive your ATV where you're staying, and ride. When your rental ends, we collect it."
+    },
+    "explore": {
+      "eyebrow": "Explore Nosara",
+      "title": "More freedom. Less planning.",
+      "intro": "Ideas for spending your days in Nosara with your own transport. A fuller local guide is on its way."
+    },
+    "faqs": {
+      "eyebrow": "FAQs",
+      "title": "Questions, answered.",
+      "intro": "Review the information currently available. For other rental details, contact us on WhatsApp.",
+      "confirmedFacts": [
+        {
+          "question": "How many people can ride?",
+          "answer": "An ATV can carry the rider and one additional passenger."
+        },
+        {
+          "question": "Does the passenger need a helmet?",
+          "answer": "Yes. The passenger must wear a helmet. Additional helmets are available for rent."
+        },
+        {
+          "question": "In which languages is the safety briefing offered?",
+          "answer": "The safety briefing is available in English and Spanish."
+        },
+        {
+          "question": "Can you deliver outside Nosara?",
+          "answer": "Yes. Delivery outside Nosara has an additional cost. Ask us for availability and pricing on WhatsApp."
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "About Us",
+      "title": "Built around your stay.",
+      "intro": "ATV2YOU is a Nosara-based rental service with a simple idea: your vehicle should come to you. We deliver, we brief, we stay reachable, and we collect when you're done.",
+      "philosophyTitle": "How we work",
+      "philosophy": [
+        "Your time in Nosara is limited. We don't think any of it should go to arranging transportation.",
+        "Vehicles arrive clean, checked and ready. You get a proper handover, not a set of keys and a signature.",
+        "We answer on WhatsApp, in English and Spanish, for as long as you're riding."
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Talk to us.",
+      "intro": "For bookings, long-term rentals or any question about your stay, WhatsApp is the fastest way to reach us.",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "serviceArea": "Service area",
+      "serviceAreaBody": "Nosara and Playa Guiones. For deliveries outside this area, ask us first.",
+      "whatsappMessage": "Hi ATV2YOU, I have a question about renting an ATV in Nosara."
+    },
+    "notFound": {
+      "title": "Page not found.",
+      "body": "The page you're looking for doesn't exist or has moved.",
+      "cta": "Back to home"
+    },
+    "error": {
+      "title": "Something went wrong.",
+      "body": "Please try again. If the problem continues, contact us on WhatsApp.",
+      "retry": "Try again"
+    }
+  },
+  "booking": {
+    "eyebrow": "Rental request",
+    "title": "Plan your Nosara ride.",
+    "intro": "Tell us what you need and send your request directly to ATV2YOU on WhatsApp. Your rental is not confirmed until our team replies with availability and final pricing.",
+    "modelLabel": "ATV model",
+    "quantityLabel": "Number of ATVs",
+    "pickupLabel": "Pick-up date",
+    "returnLabel": "Return date",
+    "locationLabel": "Delivery or pick-up location",
+    "locationPlaceholder": "Hotel, villa or street address",
+    "nameLabel": "Full name",
+    "namePlaceholder": "Your full name",
+    "commentsLabel": "Additional comments",
+    "commentsPlaceholder": "Anything else we should know?",
+    "optional": "Optional",
+    "requestNote": "This is a rental request, not a confirmed reservation. Our team will confirm availability, final pricing and payment instructions with you through WhatsApp.",
+    "submit": "Book via WhatsApp",
+    "atvSingular": "ATV",
+    "atvPlural": "ATVs",
+    "whatsappGreeting": "Hello ATV2YOU!",
+    "whatsappIntro": "I would like to request an ATV rental.",
+    "whatsappAvailability": "Could you please confirm availability and the final rental price?",
+    "whatsappThanks": "Thank you!",
+    "errors": {
+      "model": "Please choose an ATV model.",
+      "quantity": "Enter a whole number of at least one ATV.",
+      "pickup": "Choose a pick-up date.",
+      "pickupPast": "Pick-up date must be today or later.",
+      "return": "Choose a return date.",
+      "returnAfterPickup": "Return date must be later than the pick-up date.",
+      "location": "Enter a delivery or pick-up location.",
+      "name": "Enter your full name."
+    }
+  },
+  "consent": {
+    "body": "We use analytics cookies to understand how the site is used. They're only set if you agree.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "privacy": "Privacy Policy"
+  },
+  "common": {
+    "whatsappUs": "WhatsApp us",
+    "comingSoon": "Coming soon"
+  },
+  "media": {
+    "hero": "ATV parked on a tropical coastal road in Nosara",
+    "intro": "ATV delivered to the entrance of a villa in Nosara",
+    "introDetail": "Close-up of an ATV's front rack and headlight",
+    "kymco": "Kymco MXU 270 ATV",
+    "kodiak": "Yamaha Kodiak 450 ATV",
+    "exploreBeach": "Surfers walking along Playa Guiones at sunset",
+    "exploreVillage": "Café terrace in Nosara",
+    "exploreRoad": "Tree-lined road near Nosara",
+    "finalCta": "ATV on a road above the Nosara coastline at golden hour",
+    "placeholder": "Photo placeholder"
+  }
+}
