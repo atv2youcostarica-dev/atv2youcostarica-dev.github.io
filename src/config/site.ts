@@ -5,7 +5,7 @@ export const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/+$/
 
 export const site = {
   name: "ATV2YOU",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.atv2you.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://atv2youcostarica-dev.github.io").replace(/\/$/, ""),
   whatsapp: {
     e164: "50688917678",
     display: "+506 8891 7678",

@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` in `.env.local` if the canonical domain differs from `https://www.atv2you.com`. `NEXT_PUBLIC_BASE_PATH` is normally empty for local development.
+The canonical URL defaults to `https://atv2youcostarica-dev.github.io`. Set `NEXT_PUBLIC_SITE_URL` in `.env.local` for local builds if needed. `NEXT_PUBLIC_BASE_PATH` is normally empty for local development.
 
 ## Static build
 
@@ -18,7 +18,7 @@ npm run typecheck
 npm run build
 ```
 
-Next.js exports the complete site to `out/`. The build uses `NEXT_PUBLIC_BASE_PATH` as both the Next.js base path and asset prefix. Set it to the repository path, for example `/atv2you`, when building manually for a project Pages site. GitHub Actions obtains the correct value from GitHub Pages configuration. For a custom domain, configure it in Pages and add its `CNAME` file under `public/`; Pages will then build with an empty base path.
+Next.js exports the complete site to `out/`. The build uses `NEXT_PUBLIC_BASE_PATH` as both the Next.js base path and asset prefix. GitHub Actions obtains the correct value from GitHub Pages configuration; this `*.github.io` repository is served from the root path. For a custom domain, configure it in Pages, add the corresponding `CNAME` file under `public/`, and set the repository Actions variable `NEXT_PUBLIC_SITE_URL` to its `https://` URL. No custom domain is assumed by this configuration.
 
 ## GitHub Pages publishing
 
@@ -26,7 +26,7 @@ Next.js exports the complete site to `out/`. The build uses `NEXT_PUBLIC_BASE_PA
 2. In **Settings → Pages**, choose **GitHub Actions** as the build and deployment source.
 3. Ensure Actions are enabled and the repository allows the workflow's `contents: read`, `pages: write`, and `id-token: write` permissions.
 4. The `.github/workflows/deploy.yml` workflow builds `out/` and deploys it automatically on every push to `main`. A manual run is also available through **Actions → Deploy static site to GitHub Pages → Run workflow**.
-5. To use a custom domain, configure it in **Settings → Pages** and commit the corresponding `public/CNAME` file.
+5. To use a custom domain, configure it in **Settings → Pages**, commit the corresponding `public/CNAME` file, and set the repository Actions variable `NEXT_PUBLIC_SITE_URL` to its `https://` URL. The workflow otherwise uses the provisional `*.github.io` URL.
 
 The root URL redirects visitors to the English site; the language switcher keeps visitors on the equivalent English or Spanish page. Localized routes are statically generated with trailing slashes.
 

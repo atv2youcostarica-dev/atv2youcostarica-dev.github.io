@@ -40,6 +40,8 @@ jobs:
         run: echo "NEXT_PUBLIC_BASE_PATH=$PAGES_BASE_PATH" >> "$GITHUB_ENV"
 
       - name: Build static site
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://atv2youcostarica-dev.github.io' }}
         run: npm run build
 
       - name: Upload Pages artifact
