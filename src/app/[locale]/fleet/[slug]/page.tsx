@@ -6,10 +6,11 @@ import { getModel, getModelSlugs } from "@/lib/fleet/catalog";
 import { formatUsd } from "@/lib/currency";
 import { alternatesFor } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
-import { ArrowIcon, ButtonLink } from "@/components/ui/button";
+import { ArrowIcon, buttonClasses } from "@/components/ui/button";
 import { Media } from "@/components/ui/media";
 import { Reveal } from "@/components/ui/reveal";
 import { Included } from "@/components/home/included";
+import { WhatsAppLink } from "@/components/ui/whatsapp-link";
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -102,10 +103,14 @@ export default async function ModelPage({ params }: Props) {
                 {!model.rates.confirmed && process.env.NODE_ENV !== "production" ? (
                   <p className="mt-3 text-xs text-danger">{t("rateUnconfirmed")}</p>
                 ) : null}
-                <ButtonLink href={{ pathname: "/booking", query: { model: model.slug } }} size="lg" className="mt-6 w-full">
+                <WhatsAppLink
+                  location={`fleet_detail_${model.slug}`}
+                  text={t("whatsappMessage", { model: m("name") })}
+                  className={`${buttonClasses("primary", "lg")} mt-6 w-full`}
+                >
                   {t("bookNow")}
                   <ArrowIcon />
-                </ButtonLink>
+                </WhatsAppLink>
               </div>
             </div>
           </div>

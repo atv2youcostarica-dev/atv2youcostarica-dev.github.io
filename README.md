@@ -35,8 +35,8 @@ The root URL redirects visitors to the English site; the language switcher keeps
 - Copy and translations: `messages/en.json` and `messages/es.json`.
 - ATV models and displayed rates: `src/lib/fleet/catalog.ts`.
 - Photos and alt text: `src/config/media.ts` and the `media` message sections.
+- Landing page photos: replace `public/images/hero.jpg` with the hero image (recommended 2400 × 1600 px, landscape, with clear space on the left for copy). The Honda photo is `public/images/2027-fourtrax-rancher-hero_red-1505x923.webp` (1505 × 923 px); it is already connected in `src/config/media.ts`. For a higher-resolution replacement, keep that filename and use at least 1800 × 1100 px with a transparent background.
 - Contact information and WhatsApp number: `src/config/site.ts`.
 - Booking requests: `src/components/booking/booking-request-form.tsx`. The form validates the entered details in the browser and opens a prefilled `https://wa.me/` message; it does not reserve a vehicle or calculate/collect payment.
-- Hero video: `public/videos/atv2you-hero.mp4`.
 
 No database, API routes, online payment provider, or production Node.js server is required.

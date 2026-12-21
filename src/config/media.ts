@@ -14,6 +14,7 @@ export type MediaId =
   | "introDetail"
   | "kymco"
   | "kodiak"
+  | "hondaRancher"
   | "exploreBeach"
   | "exploreVillage"
   | "exploreRoad"
@@ -23,6 +24,7 @@ export type MediaEntry = {
   src: string | null;
   /** Placeholder tint while no photo is set. */
   tone: "charcoal" | "olive" | "sand";
+  fit?: "cover" | "contain";
   /** Focal point for object-position, e.g. "50% 60%". */
   focus?: string;
 };
@@ -33,6 +35,12 @@ export const media: Record<MediaId, MediaEntry> = {
   introDetail: { src: "/images/intro-detail.jpg", tone: "sand", focus: "50% 50%" },
   kymco: { src: "/images/kymco-mxu-270.jpg", tone: "sand", focus: "50% 50%" },
   kodiak: { src: "/images/yamaha-kodiak-450.jpg", tone: "olive", focus: "50% 50%" },
+  hondaRancher: {
+    src: "/images/2027-fourtrax-rancher-hero_red-1505x923.webp",
+    tone: "sand",
+    fit: "contain",
+    focus: "50% 50%",
+  },
   exploreBeach: { src: "/images/explore-beach.jpg", tone: "sand", focus: "50% 50%" },
   exploreVillage: { src: "/images/explore-village.jpg", tone: "olive", focus: "50% 50%" },
   exploreRoad: { src: "/images/explore-road.jpg", tone: "charcoal", focus: "50% 50%" },

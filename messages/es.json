@@ -3,7 +3,7 @@
     "siteName": "ATV2YOU",
     "home": {
       "title": "Alquiler de cuadraciclos en Nosara | Entrega a domicilio | ATV2YOU",
-      "description": "Alquiler de cuadraciclos premium en Nosara y Playa Guiones, entregados en tu hotel, villa o casa vacacional y recogidos al final de tu estadía."
+      "description": "Alquiler de ATVs premium en Guiones, Nosara, Costa Rica. Reserva tu ATV y te lo llevamos hasta tu puerta."
     },
     "fleet": {
       "title": "Nuestros cuadraciclos | Alquiler en Nosara | ATV2YOU",
@@ -60,11 +60,12 @@
     "switchTo": "Cambiar a {language}"
   },
   "hero": {
-    "location": "Nosara · Costa Rica",
-    "title": "Tu ATV. Entregado en tu puerta.",
-    "subtitle": "Descubre Nosara a tu manera. Alquiler de cuadraciclos premium entregados directamente en tu villa, hotel o casa vacacional.",
+    "location": "Guiones · Nosara · Costa Rica",
+    "title": "Aventura hasta tu puerta",
+    "subtitle": "Alquiler premium de ATVs en Guiones, Nosara. Nosotros lo llevamos, tú exploras.",
     "primaryCta": "Reserva tu ATV",
-    "secondaryCta": "Ver la flota",
+    "secondaryCta": "Nuestros ATVs",
+    "whatsappMessage": "Hola ATV2YOU, quisiera reservar un ATV en Guiones, Nosara.",
     "scroll": "Desliza"
   },
   "bookingBand": {
@@ -86,8 +87,8 @@
   },
   "fleet": {
     "eyebrow": "Nuestra flota",
-    "title": "Preparados para los caminos de Nosara.",
-    "subtitle": "Vehículos limpios antes de cada alquiler y entregados listos para usar.",
+    "title": "Nuestros ATVs",
+    "subtitle": "Elige tu ATV. Te lo llevamos hasta tu puerta, listo para explorar.",
     "from": "Desde",
     "perDay": "/día",
     "viewDetails": "Ver detalles",
@@ -98,10 +99,11 @@
     "price": "Precio",
     "dailyRange": "{min} a {max} días",
     "packageDays": "{days} días",
-    "perDayRate": "{price} por día",
+    "perDayRate": "{price}/día",
     "keySpecs": "Especificaciones principales",
     "specsPending": "Las especificaciones completas se publicarán pronto.",
     "rateUnconfirmed": "Tarifa por confirmar",
+    "whatsappMessage": "Hola ATV2YOU, quisiera reservar el modelo {model} en Guiones, Nosara.",
     "included": "Incluido en cada alquiler",
     "backToFleet": "Volver a la flota",
     "gallery": "Galería"
@@ -128,41 +130,49 @@
       "tagline": "Nuestro modelo de mayor cilindrada.",
       "description": "Para quienes prefieren una máquina más grande durante su estadía. Las especificaciones completas de este modelo se publicarán pronto.",
       "specs": []
+    },
+    "hondaRancher": {
+      "name": "Honda Rancher 420",
+      "tagline": "Potente 4x4 con dirección asistida.",
+      "description": "Un ATV cómodo y capaz para recorrer Nosara, con transmisión automática, inyección electrónica y dirección asistida.",
+      "specs": [
+        "Motor de 420 cc",
+        "Transmisión automática",
+        "4x4",
+        "Dirección asistida",
+        "Inyección electrónica",
+        "Tanque de 14,8 L"
+      ]
     }
   },
   "how": {
     "eyebrow": "Cómo funciona",
-    "title": "La aventura, sin complicaciones.",
+    "title": "Cómo funciona",
     "steps": [
       {
-        "title": "Elige tu ATV",
-        "body": "Recorre nuestra flota y elige el vehículo ideal para tu estadía."
+        "title": "Elige tu ATV.",
+        "body": "Encuentra el ATV ideal para tu estadía."
       },
       {
-        "title": "Selecciona tus fechas",
-        "body": "Envíanos tus fechas y confirmaremos la disponibilidad por WhatsApp."
+        "title": "Selecciona tus fechas.",
+        "body": "Dinos cuándo quieres manejar."
       },
       {
-        "title": "Lo entregamos",
-        "body": "Tu ATV llega a tu alojamiento en Nosara, listo para salir."
-      },
-      {
-        "title": "Disfruta y devuelve",
-        "body": "Explora a tu ritmo. Coordinamos la recogida al terminar tu alquiler."
+        "title": "Lo llevamos hasta tu puerta.",
+        "body": "Entregamos tu ATV en tu alojamiento."
       }
     ]
   },
   "included": {
     "eyebrow": "Qué incluye",
-    "title": "Todo listo antes de arrancar.",
+    "title": "Nos encargamos de lo esencial.",
     "items": [
-      "Entrega y recogida en tu alojamiento",
-      "Casco incluido para el conductor",
-      "Vehículo limpio en cada alquiler",
-      "Charla de seguridad en español e inglés",
-      "Un pasajero adicional permitido; el pasajero debe llevar casco alquilado",
-      "Cascos adicionales disponibles",
-      "Soporte por WhatsApp durante todo el alquiler"
+      "Entrega y recogida",
+      "Cascos",
+      "Seguro sujeto a las condiciones del alquiler",
+      "Charla de seguridad",
+      "ATVs limpios y bien mantenidos",
+      "Soporte por WhatsApp"
     ],
     "insuranceNote": "La cobertura, exclusiones, deducibles y requisitos del seguro se rigen por el contrato de alquiler y la póliza de seguro. Te recomendamos revisar ambos antes de manejar.",
     "insuranceLink": "Ver información del seguro"
@@ -228,9 +238,10 @@
     "title": "De quienes ya recorrieron con nosotros."
   },
   "finalCta": {
-    "title": "Tu aventura en Nosara empieza aquí.",
-    "body": "Elige tu ATV, selecciona tus fechas y nosotros nos encargamos del resto.",
-    "cta": "Reserva tu ATV"
+    "title": "Tu aventura empieza aquí",
+    "body": "Explora Nosara a tu ritmo. Nosotros nos encargamos del resto.",
+    "cta": "Reservar",
+    "whatsappMessage": "Hola ATV2YOU, quisiera reservar un ATV en Guiones, Nosara."
   },
   "footer": {
     "tagline": "Alquiler de cuadraciclos premium, entregados en tu puerta en Nosara, Costa Rica.",
@@ -386,6 +397,7 @@
     "introDetail": "Detalle de la parrilla delantera y el foco de un cuadraciclo",
     "kymco": "Cuadraciclo Kymco MXU 270",
     "kodiak": "Cuadraciclo Yamaha Kodiak 450",
+    "hondaRancher": "ATV Honda Rancher 420",
     "exploreBeach": "Surfistas caminando en Playa Guiones al atardecer",
     "exploreVillage": "Terraza de un café en Nosara",
     "exploreRoad": "Camino arbolado cerca de Nosara",

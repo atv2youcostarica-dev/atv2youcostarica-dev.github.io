@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { navLeft, navRight, type NavItem } from "@/config/navigation";
@@ -8,14 +8,15 @@ import { Logo } from "@/components/brand/logo";
 import { buttonClasses } from "@/components/ui/button";
 import { LanguageSwitcher } from "./language-switcher";
 import { MobileMenu } from "./mobile-menu";
-import { track } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
+import { WhatsAppLink } from "@/components/ui/whatsapp-link";
 
 /** Pages that open with a full-bleed dark image, where the header starts transparent. */
 const OVERLAY_PATHS = new Set<string>(["/"]);
 
 export function Header() {
   const t = useTranslations("nav");
+  const locale = useLocale();
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -43,13 +44,22 @@ export function Header() {
 
   const navLink = (item: NavItem) => (
     <li key={item.key}>
-      <Link
-        href={item.href}
-        aria-current={isActive(item) ? "page" : undefined}
-        className="link-line py-1 text-[0.8rem] font-medium tracking-[0.06em]"
-      >
-        {t(item.key)}
-      </Link>
+      {item.section ? (
+        <a
+          href={pathname === "/" ? `#${item.section}` : `/${locale}/#${item.section}`}
+          className="link-line py-1 text-[0.8rem] font-medium tracking-[0.06em]"
+        >
+          {t(item.key)}
+        </a>
+      ) : (
+        <Link
+          href={item.href}
+          aria-current={isActive(item) ? "page" : undefined}
+          className="link-line py-1 text-[0.8rem] font-medium tracking-[0.06em]"
+        >
+          {t(item.key)}
+        </Link>
+      )}
     </li>
   );
 
@@ -106,21 +116,13 @@ export function Header() {
             </nav>
             <LanguageSwitcher className="hidden lg:flex" />
             <span className="hidden sm:block">
-              <Link
-                href="/booking"
-                onClick={() => track("book_now_click", { location: "header" })}
-                className={buttonClasses(transparent ? "light" : "primary", "sm")}
-              >
+              <WhatsAppLink location="header" className={buttonClasses(transparent ? "light" : "primary", "sm")}>
                 {t("bookNow")}
-              </Link>
+              </WhatsAppLink>
             </span>
-            <Link
-              href="/booking"
-              onClick={() => track("book_now_click", { location: "header_mobile" })}
-              className="text-[0.75rem] font-semibold uppercase tracking-[0.16em] sm:hidden"
-            >
+            <WhatsAppLink location="header_mobile" className="text-[0.75rem] font-semibold uppercase tracking-[0.16em] sm:hidden">
               {t("book")}
-            </Link>
+            </WhatsAppLink>
           </div>
         </div>
       </header>

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { legalDocs, navLeft, navRight } from "@/config/navigation";
+import { legalDocs, navLeft } from "@/config/navigation";
 import { site } from "@/config/site";
 import { Logo } from "@/components/brand/logo";
 import { WhatsAppLink } from "@/components/ui/whatsapp-link";
@@ -22,7 +22,7 @@ export function Footer() {
         </div>
 
         <FooterColumn title={t("explore")} className="md:col-span-2">
-          {[...navLeft.slice(1), navRight[0]!].map((item) => (
+          {navLeft.slice(1).map((item) => (
             <li key={item.key}>
               <Link href={item.href} className="link-line">
                 {nav(item.key)}
@@ -41,9 +41,7 @@ export function Footer() {
           <li>
             <Link href="/contact" className="link-line">{nav("contact")}</Link>
           </li>
-          <li>
-            <Link href="/booking" className="link-line">{nav("bookNow")}</Link>
-          </li>
+          <li><WhatsAppLink location="footer_book">{nav("bookNow")}</WhatsAppLink></li>
         </FooterColumn>
 
         <FooterColumn title={t("contact")} className="md:col-span-3">

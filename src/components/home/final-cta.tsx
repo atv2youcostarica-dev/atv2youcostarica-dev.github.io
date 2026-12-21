@@ -1,8 +1,9 @@
 import { useTranslations } from "next-intl";
-import { ArrowIcon, ButtonLink } from "@/components/ui/button";
+import { ArrowIcon, buttonClasses } from "@/components/ui/button";
 import { Media } from "@/components/ui/media";
 import { Parallax } from "@/components/ui/parallax";
 import { Reveal } from "@/components/ui/reveal";
+import { WhatsAppLink } from "@/components/ui/whatsapp-link";
 
 export function FinalCta() {
   const t = useTranslations("finalCta");
@@ -17,10 +18,10 @@ export function FinalCta() {
         <Reveal>
           <h2 className="mx-auto max-w-[16ch] font-serif text-display font-medium text-balance">{t("title")}</h2>
           <p className="mx-auto mt-7 max-w-lg text-[1.05rem] leading-relaxed text-ivory/80">{t("body")}</p>
-          <ButtonLink href="/booking" variant="light" size="lg" className="mt-10">
+          <WhatsAppLink location="final_cta" text={t("whatsappMessage")} className={`${buttonClasses("light", "lg")} mt-10`}>
             {t("cta")}
             <ArrowIcon />
-          </ButtonLink>
+          </WhatsAppLink>
         </Reveal>
       </div>
     </section>

@@ -3,7 +3,7 @@
     "siteName": "ATV2YOU",
     "home": {
       "title": "ATV Rental Nosara | Delivered to Your Door | ATV2YOU",
-      "description": "Premium ATV rentals in Nosara and Playa Guiones, delivered to your hotel, villa or vacation rental and collected when your stay ends."
+      "description": "Premium ATV rentals in Guiones, Nosara, Costa Rica. Book your ATV and get it delivered to your door."
     },
     "fleet": {
       "title": "Our ATVs | ATV Rentals in Nosara | ATV2YOU",
@@ -60,11 +60,12 @@
     "switchTo": "Switch to {language}"
   },
   "hero": {
-    "location": "Nosara · Costa Rica",
-    "title": "Your ATV. Delivered to Your Door.",
-    "subtitle": "Discover Nosara on your own terms. Premium ATV rentals delivered directly to your villa, hotel, or vacation rental.",
+    "location": "Guiones · Nosara · Costa Rica",
+    "title": "Adventure Delivered to Your Door",
+    "subtitle": "Premium ATV rentals in Guiones, Nosara. We deliver, you explore.",
     "primaryCta": "Book Your ATV",
-    "secondaryCta": "Explore Our Fleet",
+    "secondaryCta": "Our ATVs",
+    "whatsappMessage": "Hi ATV2YOU, I would like to book an ATV in Guiones, Nosara.",
     "scroll": "Scroll"
   },
   "bookingBand": {
@@ -86,8 +87,8 @@
   },
   "fleet": {
     "eyebrow": "Our Fleet",
-    "title": "Prepared for Nosara's roads.",
-    "subtitle": "Vehicles cleaned before every rental and delivered ready to ride.",
+    "title": "Our ATVs",
+    "subtitle": "Choose your ride. We deliver it to your door, ready to explore.",
     "from": "From",
     "perDay": "/day",
     "viewDetails": "View Details",
@@ -98,10 +99,11 @@
     "price": "Price",
     "dailyRange": "{min} to {max} days",
     "packageDays": "{days} days",
-    "perDayRate": "{price} per day",
+    "perDayRate": "{price}/day",
     "keySpecs": "Key specifications",
     "specsPending": "Full specifications will be published shortly.",
     "rateUnconfirmed": "Rate pending confirmation",
+    "whatsappMessage": "Hi ATV2YOU, I would like to book the {model} in Guiones, Nosara.",
     "included": "Included with every rental",
     "backToFleet": "Back to our fleet",
     "gallery": "Gallery"
@@ -128,41 +130,49 @@
       "tagline": "Our larger-displacement model.",
       "description": "For riders who want a larger machine during their stay. Full specifications for this model will be published shortly.",
       "specs": []
+    },
+    "hondaRancher": {
+      "name": "Honda Rancher 420",
+      "tagline": "Confident 4x4 performance with power steering.",
+      "description": "A capable, comfortable ATV for exploring Nosara, with automatic transmission, fuel injection and power steering.",
+      "specs": [
+        "420 cc engine",
+        "Automatic transmission",
+        "4x4",
+        "Power steering",
+        "Fuel injection",
+        "14.8 L fuel tank"
+      ]
     }
   },
   "how": {
     "eyebrow": "How It Works",
-    "title": "Adventure, Made Effortless.",
+    "title": "How It Works",
     "steps": [
       {
-        "title": "Choose Your ATV",
-        "body": "Explore our fleet and select the vehicle that suits your stay."
+        "title": "Choose your ATV.",
+        "body": "Find the right ride for your stay."
       },
       {
-        "title": "Select Your Dates",
-        "body": "Send us your dates and we'll confirm availability with you on WhatsApp."
+        "title": "Select your rental dates.",
+        "body": "Tell us when you would like to ride."
       },
       {
-        "title": "We Deliver",
-        "body": "Your ATV arrives at your eligible accommodation in Nosara, ready for your adventure."
-      },
-      {
-        "title": "Enjoy & Return",
-        "body": "Explore at your own pace. We arrange pickup when your rental ends."
+        "title": "Get it delivered to your door.",
+        "body": "We bring your ATV to your accommodation."
       }
     ]
   },
   "included": {
     "eyebrow": "What's Included",
-    "title": "Everything arranged before you ride.",
+    "title": "The essentials, taken care of.",
     "items": [
-      "Delivery and pickup at your accommodation",
-      "Helmet included for the rider",
-      "A clean vehicle on every rental",
-      "Safety briefing in English and Spanish",
-      "One additional passenger is allowed; the passenger must wear a rented helmet",
-      "Additional helmets available",
-      "WhatsApp support throughout your rental"
+      "Delivery & pickup",
+      "Helmets",
+      "Insurance, subject to rental terms",
+      "Safety briefing",
+      "Clean and well-maintained ATVs",
+      "WhatsApp support"
     ],
     "insuranceNote": "Insurance coverage, exclusions, deductibles and eligibility are set out in the rental agreement and the insurance policy. Please review both before you ride.",
     "insuranceLink": "Read insurance information"
@@ -228,9 +238,10 @@
     "title": "From those who rode with us."
   },
   "finalCta": {
-    "title": "Your Nosara Adventure Starts Here.",
-    "body": "Choose your ATV, select your dates, and let us take care of the rest.",
-    "cta": "Book Your ATV"
+    "title": "Your Adventure Starts Here",
+    "body": "Explore Nosara at your own pace. We'll take care of the rest.",
+    "cta": "Book Now",
+    "whatsappMessage": "Hi ATV2YOU, I would like to book an ATV in Guiones, Nosara."
   },
   "footer": {
     "tagline": "Premium ATV rentals, delivered to your door in Nosara, Costa Rica.",
@@ -386,6 +397,7 @@
     "introDetail": "Close-up of an ATV's front rack and headlight",
     "kymco": "Kymco MXU 270 ATV",
     "kodiak": "Yamaha Kodiak 450 ATV",
+    "hondaRancher": "Honda Rancher 420 ATV",
     "exploreBeach": "Surfers walking along Playa Guiones at sunset",
     "exploreVillage": "Café terrace in Nosara",
     "exploreRoad": "Tree-lined road near Nosara",

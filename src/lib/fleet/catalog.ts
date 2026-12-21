@@ -30,6 +30,26 @@ const catalog: AtvModel[] = [
     active: true,
   },
   {
+    slug: "honda-rancher-420",
+    messageKey: "hondaRancher",
+    brand: "Honda",
+    model: "Rancher 420",
+    mediaId: "hondaRancher",
+    galleryIds: ["hondaRancher"],
+    rates: {
+      currency: "USD",
+      dailyRate: 120,
+      packages: [
+        { days: 7, price: 700 },
+        { days: 14, price: 1330 },
+        { days: 30, price: 2400 },
+      ],
+      confirmed: true,
+    },
+    sortOrder: 2,
+    active: true,
+  },
+  {
     slug: "yamaha-kodiak-450",
     messageKey: "kodiak",
     brand: "Yamaha",
@@ -42,7 +62,7 @@ const catalog: AtvModel[] = [
       packages: [],
       confirmed: false,
     },
-    sortOrder: 2,
+    sortOrder: 3,
     active: false,
   },
 ];

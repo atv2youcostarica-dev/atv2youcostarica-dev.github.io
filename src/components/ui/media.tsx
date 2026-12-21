@@ -37,7 +37,7 @@ export function Media({ id, className, sizes = "100vw", priority, decorative }: 
         fill
         sizes={sizes}
         priority={priority}
-        className={cn("object-cover", className)}
+        className={cn(entry.fit === "contain" ? "object-contain" : "object-cover", className)}
         style={entry.focus ? { objectPosition: entry.focus } : undefined}
       />
     );

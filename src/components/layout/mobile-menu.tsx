@@ -1,14 +1,12 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef } from "react";
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { navLeft, navRight, type NavItem } from "@/config/navigation";
-import { site } from "@/config/site";
 import { Logo } from "@/components/brand/logo";
 import { buttonClasses } from "@/components/ui/button";
 import { LanguageSwitcher } from "./language-switcher";
-import { track } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import { WhatsAppLink } from "@/components/ui/whatsapp-link";
 
@@ -18,11 +16,12 @@ type Props = {
   isActive: (item: NavItem) => boolean;
 };
 
-const items: NavItem[] = [...navLeft, ...navRight, { key: "about", href: "/about" }];
+const items: NavItem[] = [...navLeft, ...navRight];
 
 export function MobileMenu({ open, onClose, isActive }: Props) {
   const t = useTranslations("nav");
-  const common = useTranslations("common");
+  const locale = useLocale();
+  const pathname = usePathname();
   const panelRef = useRef<HTMLDivElement>(null);
 
   // Lock scroll, close on Escape, keep focus inside the panel.
@@ -91,35 +90,38 @@ export function MobileMenu({ open, onClose, isActive }: Props) {
               className={cn("transition-[opacity,transform] duration-700 ease-[var(--ease-editorial)]", open ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0")}
               style={{ transitionDelay: open ? `${120 + i * 50}ms` : "0ms" }}
             >
-              <Link
-                href={item.href}
-                onClick={onClose}
-                aria-current={isActive(item) ? "page" : undefined}
-                className={cn(
-                  "block py-2 font-serif text-[2.4rem] leading-tight",
-                  isActive(item) ? "text-sand" : "text-ivory",
-                )}
-              >
-                {t(item.key)}
-              </Link>
+              {item.section ? (
+                <a
+                  href={pathname === "/" ? `#${item.section}` : `/${locale}/#${item.section}`}
+                  onClick={onClose}
+                  className="block py-2 font-serif text-[2.4rem] leading-tight text-ivory"
+                >
+                  {t(item.key)}
+                </a>
+              ) : (
+                <Link
+                  href={item.href}
+                  onClick={onClose}
+                  aria-current={isActive(item) ? "page" : undefined}
+                  className={cn(
+                    "block py-2 font-serif text-[2.4rem] leading-tight",
+                    isActive(item) ? "text-sand" : "text-ivory",
+                  )}
+                >
+                  {t(item.key)}
+                </Link>
+              )}
             </li>
           ))}
         </ul>
       </nav>
 
       <div className="container-site space-y-4 pb-10">
-        <Link
-          href="/booking"
-          onClick={() => {
-            track("book_now_click", { location: "mobile_menu" });
-            onClose();
-          }}
+        <WhatsAppLink
+          location="mobile_menu"
           className={buttonClasses("light", "lg", "w-full")}
         >
           {t("bookNow")}
-        </Link>
-        <WhatsAppLink location="mobile_menu" className={buttonClasses("outlineLight", "lg", "w-full")}>
-          {common("whatsappUs")} · {site.whatsapp.display}
         </WhatsAppLink>
       </div>
     </div>

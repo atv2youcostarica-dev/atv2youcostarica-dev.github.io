@@ -8,6 +8,7 @@ import { routing } from "@/i18n/routing";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { MobileBookBar } from "@/components/layout/mobile-book-bar";
+import { FloatingWhatsApp } from "@/components/layout/floating-whatsapp";
 import { ConsentAndAnalytics } from "@/components/layout/consent";
 
 export function generateStaticParams() {
@@ -42,6 +43,7 @@ export default async function LocaleLayout({
         <main id="main">{children}</main>
         <Footer />
         <MobileBookBar />
+        <FloatingWhatsApp />
         <ConsentAndAnalytics />
       </NextIntlClientProvider>
     </>

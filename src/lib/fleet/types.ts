@@ -22,7 +22,7 @@ export type RateTable = {
 export type AtvModel = {
   slug: string;
   /** Key under "models" in messages/{en,es}.json for name, tagline, description and specs. */
-  messageKey: "kymco" | "kodiak";
+  messageKey: "kymco" | "kodiak" | "hondaRancher";
   brand: string;
   model: string;
   mediaId: MediaId;
