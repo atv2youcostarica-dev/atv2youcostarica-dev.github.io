@@ -12,7 +12,13 @@ export function Hero() {
   return (
     <section className="relative flex min-h-[100svh] items-end overflow-hidden bg-charcoal text-ivory">
       <div className="hero-zoom absolute inset-0">
-        <Media id="hero" priority sizes="100vw" decorative />
+        <Media
+          id="hero"
+          className="object-[50%_50%] md:object-[50%_85%]"
+          priority
+          sizes="100vw"
+          decorative
+        />
       </div>
       <div className="absolute inset-0 bg-[#101514]/35" aria-hidden="true" />
       <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-black/30 to-transparent" aria-hidden="true" />

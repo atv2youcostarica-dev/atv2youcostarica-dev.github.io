@@ -30,7 +30,7 @@ export type MediaEntry = {
 };
 
 export const media: Record<MediaId, MediaEntry> = {
-  hero: { src: "/images/hero.jpg", tone: "charcoal", focus: "50% 50%" },
+  hero: { src: "/images/hero.webp", tone: "charcoal" },
   intro: { src: "/images/intro.jpg", tone: "olive", focus: "50% 50%" },
   introDetail: { src: "/images/intro-detail.jpg", tone: "sand", focus: "50% 50%" },
   kymco: { src: "/images/kymco-mxu-270.jpg", tone: "sand", focus: "50% 50%" },
